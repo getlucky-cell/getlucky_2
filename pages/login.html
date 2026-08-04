@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión | Get Luky</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<section class="loginPagina">
+
+    <div class="formularioLogin">
+
+        <h1>Bienvenido</h1>
+        <p>Inicia sesión para continuar.</p>
+
+        <form id="formLogin">
+
+            <input
+                type="email"
+                id="correo"
+                placeholder="Correo electrónico"
+                required>
+
+            <div class="password-box">
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Contraseña"
+                    required>
+
+                <span class="toggle-password"
+                    onclick="mostrarPassword('password', this)">
+                    👁️
+                </span>
+            </div>
+
+            <a href="#" class="olvide">
+                ¿Olvidaste tu contraseña?
+            </a>
+
+            <button type="submit">
+                Iniciar sesión
+            </button>
+
+            <p class="crearCuenta">
+                ¿No tienes cuenta?
+                <a href="registro.html">
+                    Crear una cuenta
+                </a>
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<script src="login.js"></script>
+
+</body>
+</html>
