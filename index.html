@@ -36,9 +36,9 @@
         <input type="text" placeholder="Buscar postres...">
     </div>
 
-    <a href="#" class="carrito">
-        🛒 <span id="contadorCarrito">0</span>
-    </a>
+   <a href="pages/carrito.html" class="carrito">
+    🛒 <span id="contadorCarrito">0</span>
+</a>
 
     <a href="pages/login.html" class="login">
         Iniciar sesión
@@ -116,179 +116,186 @@
 <section class="productos" id="productos">
 
     <div class="titulo-seccion">
-
         <h2>🍰 Nuestros Postres Destacados</h2>
 
         <p>
             Descubre los favoritos de nuestros clientes, preparados con ingredientes frescos
             y el toque especial de Get Luky.
         </p>
-
     </div>
 
     <div class="contenedor-productos">
 
-        <!-- Producto 1 -->
+    <!-- PRODUCTO 1 -->
+    <div class="producto">
 
-        <div class="producto">
+        <div class="badge">🔥 Más vendido</div>
 
-            <div class="badge">🔥 Más vendido</div>
+        <img src="img/1.jpg" alt="Brownie Premium">
 
-            <img src="img/1.jpg" alt="Brownie">
+        <div class="info-producto">
 
-            <div class="info-producto">
+            <h3>Brownie Premium</h3>
 
-                <h3>Brownie Premium</h3>
+            <div class="estrellas">⭐⭐⭐⭐⭐</div>
+            <p>
+                Brownie artesanal elaborado con chocolate colombiano y nueces.
+            </p>
+            <div class="precio">$18.000</div>
+            <div class="botones">
 
-                <div class="estrellas">
-                    ⭐⭐⭐⭐⭐
-                </div>
+                <button
+                    class="ver"
+                    data-nombre="Brownie Premium"
+                    data-precio="18000"
+                    data-imagen="img/1.jpg"
+                    data-descripcion="Brownie artesanal elaborado con chocolate colombiano y nueces.">
+                    👁 Ver
+                </button>
 
-                <p>
-                    Brownie artesanal elaborado con chocolate colombiano y nueces.
-                </p>
-
-                <div class="precio">
-                    $180.000
-                </div>
-
-                <div class="botones">
-
-                    <button class="ver">
-                        👁 Ver
-                    </button>
-
-                    <button class="agregar">
-                        🛒 Añadir
-                    </button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-        <!-- Producto 2 -->
-
-        <div class="producto">
-
-            <div class="badge oferta">🎉 Oferta</div>
-
-            <img src="img/2.jpg" alt="Cheesecake">
-
-            <div class="info-producto">
-
-                <h3>Cheesecake</h3>
-
-                <div class="estrellas">
-                    ⭐⭐⭐⭐⭐
-                </div>
-
-                <p>
-                    Delicioso cheesecake de fresa con queso crema.
-                </p>
-
-                <div class="precio">
-                    $220.000
-                </div>
-
-                <div class="botones">
-
-                    <button class="ver">
-                        👁 Ver
-                    </button>
-
-                    <button class="agregar">
-                        🛒 Añadir
-                    </button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-        <!-- Producto 3 -->
-
-        <div class="producto">
-
-            <div class="badge nuevo">🧁 Nuevo</div>
-
-            <img src="img/3.jpg" alt="Cupcake">
-
-            <div class="info-producto">
-
-                <h3>Cupcake Deluxe</h3>
-
-                <div class="estrellas">
-                    ⭐⭐⭐⭐⭐
-                </div>
-
-                <p>
-                    Cupcake de vainilla con crema de chocolate y chispas.
-                </p>
-
-                <div class="precio">
-                    $120.000
-                </div>
-
-                <div class="botones">
-
-                    <button class="ver">
-                        👁 Ver
-                    </button>
-
-                    <button class="agregar">
-                        🛒 Añadir
-                    </button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-        <!-- Producto 4 -->
-
-        <div class="producto">
-
-            <div class="badge favorito">❤️ Favorito</div>
-
-            <img src="img/4.jpg" alt="Galletas">
-
-            <div class="info-producto">
-
-                <h3>Galletas Lucky</h3>
-
-                <div class="estrellas">
-                    ⭐⭐⭐⭐☆
-                </div>
-
-                <p>
-                    Galletas artesanales con chispas de chocolate.
-                </p>
-
-                <div class="precio">
-                    $80.0000
-                </div>
-
-                <div class="botones">
-
-                    <button class="ver">
-                        👁 Ver
-                    </button>
-
-                    <button class="agregar">
-                        🛒 Añadir
-                    </button>
-
-                </div>
+                <button
+                    class="agregar"
+                    data-nombre="Brownie Premium"
+                    data-precio="18000">
+                    🛒 Añadir
+                </button>
 
             </div>
 
         </div>
 
     </div>
+
+    <!-- PRODUCTO 2 -->
+    <div class="producto">
+
+        <div class="badge oferta">🎉 Oferta</div>
+
+        <img src="img/2.jpg" alt="Cheesecake">
+
+        <div class="info-producto">
+
+            <h3>Cheesecake</h3>
+
+            <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+            <p>
+                Delicioso cheesecake de fresa con queso crema.
+            </p>
+
+            <div class="precio">$22.000</div>
+
+            <div class="botones">
+
+                <button
+                    class="ver"
+                    data-nombre="Cheesecake"
+                    data-precio="22000"
+                    data-imagen="img/2.jpg"
+                    data-descripcion="Delicioso cheesecake de fresa con queso crema.">
+                    👁 Ver
+                </button>
+
+                <button
+                    class="agregar"
+                    data-nombre="Cheesecake"
+                    data-precio="22000">
+                    🛒 Añadir
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PRODUCTO 3 -->
+    <div class="producto">
+
+        <div class="badge nuevo">🧁 Nuevo</div>
+
+        <img src="img/3.jpg" alt="Cupcake Deluxe">
+
+        <div class="info-producto">
+
+            <h3>Cupcake Deluxe</h3>
+
+            <div class="estrellas">⭐⭐⭐⭐⭐</div>
+
+            <p>
+                Cupcake de vainilla con crema de chocolate y chispas.
+            </p>
+
+            <div class="precio">$12.000</div>
+
+            <div class="botones">
+
+                <button
+                    class="ver"
+                    data-nombre="Cupcake Deluxe"
+                    data-precio="12000"
+                    data-imagen="img/3.jpg"
+                    data-descripcion="Cupcake de vainilla con crema de chocolate y chispas.">
+                    👁 Ver
+                </button>
+
+                <button
+                    class="agregar"
+                    data-nombre="Cupcake Deluxe"
+                    data-precio="12000">
+                    🛒 Añadir
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PRODUCTO 4 -->
+    <div class="producto">
+
+        <div class="badge favorito">❤️ Favorito</div>
+
+        <img src="img/4.jpg" alt="Galletas Lucky">
+
+        <div class="info-producto">
+
+            <h3>Galletas Lucky</h3>
+
+            <div class="estrellas">⭐⭐⭐⭐☆</div>
+
+            <p>
+                Galletas artesanales con chispas de chocolate.
+            </p>
+
+            <div class="precio">$8000</div>
+
+            <div class="botones">
+
+                <button
+                    class="ver"
+                    data-nombre="Galletas Lucky"
+                    data-precio="8000"
+                    data-imagen="img/4.jpg"
+                    data-descripcion="Galletas artesanales con chispas de chocolate.">
+                    👁 Ver
+                </button>
+
+                <button
+                    class="agregar"
+                    data-nombre="Galletas Lucky"
+                    data-precio="8000">
+                    🛒 Añadir
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
 
 </section>
 <!-- ========== NOSOTROS ========== -->
@@ -404,40 +411,26 @@
 
     <div class="footer-contenido">
 
+        ...
 
-
-        <h2>🍫 GET LUKY</h2>
-
-        <p>petro precidente hp.</p>
-
-        <div class="redes">
-
-            <a href="#">📘 Facebook</a>
-
-            <a href="#">📷 Instagram</a>
-
-            <a href="#">🎵 TikTok</a>
-
-            <a href="#">💬 WhatsApp</a>
-
-        </div>
-
-        <hr>
-
-        <p>
-            2026 Get Luky | Todos los derechos reservado SENA 
-        </p>
     </div>
+
 </footer>
-<script src="script.js"></script>
-<!-- Modal -->
-<div id="modalRegistro" class="modal">
 
-    ...
-
+<!-- ================= MODAL PRODUCTO ================= -->
+<div id="modalProducto" class="modalProducto">
+    <div class="contenidoModal">
+        <span class="cerrarProducto">&times;</span>
+        <img id="modalImagen" src="" alt="">
+        <h2 id="modalNombre"></h2>
+        <div class="estrellas">
+            ⭐⭐⭐⭐⭐
+        </div>
+        <p id="modalDescripcion"></p>
+        <h3 id="modalPrecio"></h3>
+        <button id="btnAgregarModal">
+            🛒 Agregar al carrito
+        </button>
+    </div>
 </div>
-
 <script src="script.js"></script>
-
-</body>
-</html>
