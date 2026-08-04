@@ -8,32 +8,64 @@
 </head>
 <body>
 <section class="registroPagina">
-    <div class="formularioRegistro">
+     <div class="formularioRegistro">
         <h1>Crear una cuenta</h1>
         <p>Completa tus datos para comenzar.</p>
-        <form>
-            <input type="text" placeholder="Nombre completo" required>
-            <input type="email" placeholder="Correo electrónico" required>
-            <input type="password" placeholder="Contraseña" required>
-            <input type="password" placeholder="Confirmar contraseña" required>
-            <input type="tel" placeholder="Teléfono">
-            <input type="date">
-            <select>
-                <option>Ciudad</option>
-                <option>Bogotá</option>
-                <option>Medellín</option>
-                <option>Cali</option>
-                <option>Barranquilla</option>
-            </select>
-            <label>
-                <input type="checkbox">
-                Acepto los términos y condiciones.
-            </label>
-            <button type="submit">
-                Crear cuenta
-            </button>
-        </form>
+       <form id="formRegistro">
+     <input
+      type="text"
+     id="nombre"
+     placeholder="Nombre"
+     oninput="this.value=this.value.replace(/[^A-Za-zÁÉÍÓÚáéíóúÑñ ]/g,'')"
+     required>
+     <small id="errorNombre" class="error"></small>
+     <input
+     type="text"
+     id="apellido"
+     placeholder="Apellido"
+     oninput="this.value=this.value.replace(/[^A-Za-zÁÉÍÓÚáéíóúÑñ ]/g,'')"
+     required>
+     <small id="errorApellido" class="error"></small>
+     <input type="email" id="correo" placeholder="Correo electrónico" required>
+     <small id="errorCorreo" class="error"></small>
+     <div class="password-box">
+     <input type="password" id="password" placeholder="Contraseña" required>
+     <span class="toggle-password" onclick="mostrarPassword('password', this)">👁️</span>
+     </div>
+     <small id="errorPassword" class="error"></small>
+     <div class="password-box">
+     <input type="password" id="confirmar" placeholder="Confirmar contraseña" required>
+     <span class="toggle-password" onclick="mostrarPassword('confirmar', this)">👁️</span>
+     </div>
+     <small id="errorConfirmar" class="error"></small>
+     <small id="errorConfirmar" class="error"></small>
+     <input
+     type="tel"
+     id="telefono"
+     placeholder="Teléfono"
+     maxlength="10"
+     oninput="this.value=this.value.replace(/[^0-9]/g,'')"
+     required>
+     <small id="errorTelefono" class="error"></small>
+     <input type="date" id="fechaNacimiento">
+     <select id="ciudad">
+        <option value="">Seleccione una ciudad</option>
+        <option>Bogotá</option>
+        <option>Medellín</option>
+        <option>Cali</option>
+        <option>Barranquilla</option>
+    </select>
+
+    <label
+        <input type="checkbox" id="terminos" required>
+        Acepto los términos y condiciones.
+    </label>
+    <button type="submit">
+        Crear cuenta
+     </button>
+      </form>
     </div>
 </section>
+<script src="registro.js"></script>
 </body>
 </html>
