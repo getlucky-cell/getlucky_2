@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Administrador | Get Luky</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+</head>
+
+<body>
+
+<div class="admin-layout">
+
+    <!-- =========================
+         MENÚ LATERAL
+    ========================== -->
+
+    <aside class="admin-sidebar">
+
+        <div class="admin-logo">
+
+            <div class="logo-icon">
+                🍰
+            </div>
+
+            <div>
+                <strong>GET LUKY</strong>
+                <span>Administrador</span>
+            </div>
+
+        </div>
+
+
+        <nav class="admin-menu">
+
+            <a href="#" class="menu-item activo">
+                🏠
+                <span>Inicio</span>
+            </a>
+
+            <a href="#usuarios" class="menu-item">
+                👥
+                <span>Usuarios</span>
+            </a>
+
+            <a href="../procesos/procesos.html"
+               class="menu-item">
+
+                ⚙️
+                <span>Procesos</span>
+
+            </a>
+
+            <a href="../inventario/inventario.html"
+               class="menu-item">
+
+                📦
+                <span>Inventario</span>
+
+            </a>
+
+            <a href="../produccion/produccion.html"
+               class="menu-item">
+
+                🧁
+                <span>Producción</span>
+
+            </a>
+
+            <a href="../pedidos/pedidos.html"
+               class="menu-item">
+
+                🛒
+                <span>Pedidos</span>
+
+            </a>
+
+            <a href="../ventas/ventas.html"
+               class="menu-item">
+
+                💰
+                <span>Ventas</span>
+
+            </a>
+
+            <a href="../distribucion/distribucion.html"
+               class="menu-item">
+
+                🚚
+                <span>Distribución</span>
+
+            </a>
+
+        </nav>
+
+
+        <button
+            class="btn-cerrar"
+            onclick="cerrarSesion()">
+
+            🚪 Cerrar sesión
+
+        </button>
+
+    </aside>
+
+
+
+    <!-- =========================
+         CONTENIDO PRINCIPAL
+    ========================== -->
+
+    <main class="admin-content">
+
+
+        <!-- CABECERA -->
+
+        <header class="admin-header">
+
+            <div>
+
+                <h1>Panel de Administrador</h1>
+
+                <p>
+                    Gestiona los procesos de Get Luky
+                </p>
+
+            </div>
+
+
+            <div class="admin-user">
+
+                <span>👤</span>
+
+                <div>
+
+                    <strong id="nombreAdministrador">
+                        Administrador
+                    </strong>
+
+                    <small>
+                        Administrador
+                    </small>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =========================
+             ACCESOS RÁPIDOS
+        ========================== -->
+
+        <section class="accesos-section">
+
+            <div class="section-title">
+
+                <h2>Gestión de procesos</h2>
+
+                <p>
+                    Accede rápidamente a cada módulo
+                </p>
+
+            </div>
+
+
+            <div class="procesos-grid">
+
+
+                <!-- PROCESOS -->
+
+                <a
+                    href="../procesos/procesos.html"
+                    class="proceso-card">
+
+                    <div class="proceso-icon">
+                        ⚙️
+                    </div>
+
+                    <div>
+
+                        <h3>Procesos</h3>
+
+                        <p>
+                            Gestionar procesos
+                        </p>
+
+                    </div>
+
+                    <span class="flecha">
+                        →
+                    </span>
+
+                </a>
+
+
+
+                <!-- INVENTARIO -->
+
+                <a
+                    href="../inventario/inventario.html"
+                    class="proceso-card">
+
+                    <div class="proceso-icon">
+                        📦
+                    </div>
+
+                    <div>
+
+                        <h3>Inventario</h3>
+
+                        <p>
+                            Insumos y existencias
+                        </p>
+
+                    </div>
+
+                    <span class="flecha">
+                        →
+                    </span>
+
+                </a>
+
+
+
+                <!-- PRODUCCIÓN -->
+
+                <a
+                    href="../produccion/produccion.html"
+                    class="proceso-card">
+
+                    <div class="proceso-icon">
+                        🧁
+                    </div>
+
+                    <div>
+
+                        <h3>Producción</h3>
+
+                        <p>
+                            Control de producción
+                        </p>
+
+                    </div>
+
+                    <span class="flecha">
+                        →
+                    </span>
+
+                </a>
+
+
+
+                <!-- PEDIDOS -->
+
+                <a
+                    href="../pedidos/pedidos.html"
+                    class="proceso-card">
+
+                    <div class="proceso-icon">
+                        🛒
+                    </div>
+
+                    <div>
+
+                        <h3>Pedidos</h3>
+
+                        <p>
+                            Gestionar pedidos
+                        </p>
+
+                    </div>
+
+                    <span class="flecha">
+                        →
+                    </span>
+
+                </a>
+
+
+
+                <!-- VENTAS -->
+
+                <a
+                    href="../ventas/ventas.html"
+                    class="proceso-card">
+
+                    <div class="proceso-icon">
+                        💰
+                    </div>
+
+                    <div>
+
+                        <h3>Ventas</h3>
+
+                        <p>
+                            Control de ventas
+                        </p>
+
+                    </div>
+
+                    <span class="flecha">
+                        →
+                    </span>
+
+                </a>
+
+
+
+                <!-- DISTRIBUCIÓN -->
+
+                <a
+                    href="../distribucion/distribucion.html"
+                    class="proceso-card">
+
+                    <div class="proceso-icon">
+                        🚚
+                    </div>
+
+                    <div>
+
+                        <h3>Distribución</h3>
+
+                        <p>
+                            Gestionar entregas
+                        </p>
+
+                    </div>
+
+                    <span class="flecha">
+                        →
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             USUARIO ACTIVO
+        ========================== -->
+
+        <section
+            class="usuario-section"
+            id="usuarios">
+
+            <div class="section-title">
+
+                <h2>Usuario activo</h2>
+
+                <p>
+                    Información de la sesión actual
+                </p>
+
+            </div>
+
+
+            <div id="listaUsuarios"></div>
+
+        </section>
+
+
+    </main>
+
+</div>
+
+
+<script src="../js/admin.js"></script>
+
+</body>
+
+</html>

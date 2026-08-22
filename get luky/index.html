@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Luky | La suerte tiene sabor</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- === HEADER ============= -->
+    <header>
+
+        <div class="logo">
+            <img src="img/Screenshot_2026-07-27_223927-removebg-preview.png" alt="Logo Get Luky">
+            <h2>GET LUKY</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#productos">Catálogo</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="acciones">
+            <div class="buscar">
+                <input type="text" placeholder="Buscar postres...">
+            </div>
+
+            <a href="pages/carrito.html" class="carrito">
+                🛒 <span id="contadorCarrito">0</span>
+            </a>
+
+            <a href="pages/login.html" class="login">
+                Iniciar sesión
+            </a>
+
+            <a href="pages/registro.html" class="registroHeader">
+                Crear cuenta
+            </a>
+        </div>
+
+    </header>
+
+    <!-- =========== HERO ========== -->
+    <section class="hero">
+
+        <!-- IZQUIERDA -->
+        <div class="hero-izquierda">
+            <img src="img/Screenshot_2026-07-27_223927-removebg-preview.png" class="logoGrande" alt="Logo">
+            <h1>GET LUKY</h1>
+            <h3>La suerte tiene sabor 🍫</h3>
+            <p>
+                Cada postre que elaboramos está preparado con ingredientes
+                frescos, recetas artesanales y mucho amor para hacer tus
+                momentos más dulces e inolvidables.
+            </p>
+            <a href="#productos" class="btnPrincipal">
+                🍰 Explorar catálogo
+            </a>
+        </div>
+
+        <!-- CENTRO -->
+        <div class="hero-centro">
+            <div class="carrusel">
+                <div class="slides">
+                    <div class="slide"><img src="img/1.jpg" alt="Postre 1"></div>
+                    <div class="slide"><img src="img/2.jpg" alt="Postre 2"></div>
+                    <div class="slide"><img src="img/3.jpg" alt="Postre 3"></div>
+                </div>
+                <button class="prev">❮</button>
+                <button class="next">❯</button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ========== PRODUCTOS ======= -->
+    <section class="productos" id="productos">
+
+        <div class="titulo-seccion">
+            <h2>🍰 Nuestros Postres Destacados</h2>
+            <p>
+                Descubre los favoritos de nuestros clientes, preparados con ingredientes frescos
+                y el toque especial de Get Luky.
+            </p>
+        </div>
+
+        <div class="contenedor-productos">
+
+            <!-- PRODUCTO 1 -->
+            <div class="producto">
+                <div class="badge">🔥 Más vendido</div>
+                <img src="img/1.jpg" alt="Brownie Premium">
+                <div class="info-producto">
+                    <h3>Brownie Premium</h3>
+                    <div class="estrellas">⭐⭐⭐⭐⭐</div>
+                    <p>Brownie artesanal elaborado con chocolate colombiano y nueces.</p>
+                    <div class="precio">$18.000</div>
+                    <div class="botones">
+                        <button class="ver" data-nombre="Brownie Premium" data-precio="18000" data-imagen="img/1.jpg" data-descripcion="Brownie artesanal elaborado con chocolate colombiano y nueces.">👁 Ver</button>
+                        <button class="agregar" data-nombre="Brownie Premium" data-precio="18000">🛒 Añadir</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 2 -->
+            <div class="producto">
+                <div class="badge oferta">🎉 Oferta</div>
+                <img src="img/2.jpg" alt="Cheesecake">
+                <div class="info-producto">
+                    <h3>Cheesecake</h3>
+                    <div class="estrellas">⭐⭐⭐⭐⭐</div>
+                    <p>Delicioso cheesecake de fresa con queso crema.</p>
+                    <div class="precio">$22.000</div>
+                    <div class="botones">
+                        <button class="ver" data-nombre="Cheesecake" data-precio="22000" data-imagen="img/2.jpg" data-descripcion="Delicioso cheesecake de fresa con queso crema.">👁 Ver</button>
+                        <button class="agregar" data-nombre="Cheesecake" data-precio="22000">🛒 Añadir</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 3 -->
+            <div class="producto">
+                <div class="badge nuevo">🧁 Nuevo</div>
+                <img src="img/3.jpg" alt="Cupcake Deluxe">
+                <div class="info-producto">
+                    <h3>Cupcake Deluxe</h3>
+                    <div class="estrellas">⭐⭐⭐⭐⭐</div>
+                    <p>Cupcake de vainilla con crema de chocolate y chispas.</p>
+                    <div class="precio">$12.000</div>
+                    <div class="botones">
+                        <button class="ver" data-nombre="Cupcake Deluxe" data-precio="12000" data-imagen="img/3.jpg" data-descripcion="Cupcake de vainilla con crema de chocolate y chispas.">👁 Ver</button>
+                        <button class="agregar" data-nombre="Cupcake Deluxe" data-precio="12000">🛒 Añadir</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 4 -->
+            <div class="producto">
+                <div class="badge favorito">❤️ Favorito</div>
+                <img src="img/4.jpg" alt="Galletas Lucky">
+                <div class="info-producto">
+                    <h3>Galletas Lucky</h3>
+                    <div class="estrellas">⭐⭐⭐⭐☆</div>
+                    <p>Galletas artesanales con chispas de chocolate.</p>
+                    <div class="precio">$8000</div>
+                    <div class="botones">
+                        <button class="ver" data-nombre="Galletas Lucky" data-precio="8000" data-imagen="img/4.jpg" data-descripcion="Galletas artesanales con chispas de chocolate.">👁 Ver</button>
+                        <button class="agregar" data-nombre="Galletas Lucky" data-precio="8000">🛒 Añadir</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ========== NOSOTROS ========== -->
+    <section class="nosotros" id="nosotros">
+
+        <div class="nosotros-imagen">
+            <img src="img/Screenshot_2026-07-27_223927-removebg-preview.png" alt="Get Luky">
+        </div>
+
+        <div class="nosotros-texto">
+            <h2>❤️ Nuestra Historia</h2>
+            <p>En <strong>Get Luky</strong> este es nuestro proyecto. Gracias SENA ❤️</p>
+            <a href="#productos" class="btnPrincipal">🍰 Ver nuestros postres</a>
+        </div>
+
+    </section>
+
+    <!-- ======== PROMOCIONES =========== -->
+    <section class="promociones">
+        <h2>🎉 Promoción de la Semana</h2>
+        <div class="promo">
+            <div>
+                <h3>Cigarrillo + Tinto</h3>
+                <p>Disfruta nuestro producto premium acompañado de un delicioso tinto.</p>
+            </div>
+            <div class="precioPromo">
+                <span class="antes">$22.000</span>
+                <span class="ahora">$17.000</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== CONTACTO ======= -->
+    <section class="contacto" id="contacto">
+        <h2>📞 Contáctanos</h2>
+        <div class="contacto-grid">
+            <div>
+                <h3>📍 Dirección</h3>
+                <p>Sede Principal</p>
+            </div>
+            <div>
+                <h3>📱 Teléfono</h3>
+                <p>+57 3024838885</p>
+            </div>
+            <div>
+                <h3>✉ Correo</h3>
+                <p>contacto@getluky.com</p>
+            </div>
+            <div>
+                <h3>🕒 Horario</h3>
+                <p>Lunes a Domingo<br>8:00 AM - 8:00 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======== FOOTER ========== -->
+    <footer>
+        <div class="footer-contenido">
+            <p>&copy; 2026 Get Luky - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- ================= MODAL PRODUCTO ================= -->
+    <div id="modalProducto" class="modalProducto">
+        <div class="contenidoModal">
+            <span class="cerrarProducto">&times;</span>
+            <img id="modalImagen" src="" alt="">
+            <h2 id="modalNombre"></h2>
+            <div class="estrellas">⭐⭐⭐⭐⭐</div>
+            <p id="modalDescripcion"></p>
+            <h3 id="modalPrecio"></h3>
+            <button id="btnAgregarModal">🛒 Agregar al carrito</button>
+        </div>
+    </div>
+
+    <!-- Cargar JS principal del catálogo y carrusel -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
